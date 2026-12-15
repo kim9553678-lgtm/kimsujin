@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김수진 포트폴리오 | 나들AI관광연구소</title>
+<meta name="description" content="SUJIN KIM 포트폴리오 · AI로 일하는">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --bg:#FFFFFF; --paper:#FFFFFF; --panel:#FEF7F9; --ink:#1B1B1D; --mute:#77736A; --rule:#E3DFD6;
+  --blue:#2A2A2E; --blue-2:#4A4A50; --blue-3:#2A2A2E; --sky:#FDF5F7;
+  --pink:#FBEDF1; --orange:#FBEDF1; --lime:#FBEDF1; --lilac:#FBEDF1; --folder:#FAE7EC;
+  --tab-a:#FBEEF2; --tab-b:#F8E8ED; --num:#c9a7b1; --hover:#F3D3DD; --line:#F0EAEC; --line-2:#EFE9EB; --btn-line:#F3DDE4;
+  --pad:clamp(16px,4vw,64px);
+  --disp:"Anton",sans-serif; --serif:"Instrument Serif",serif; --ui:"Inter Tight",sans-serif;
+  --ko:"Pretendard",-apple-system,"Malgun Gothic",sans-serif; --hand:"Nanum Pen Script",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;background:var(--bg);color:var(--ink);font-family:var(--ko);font-size:16px;line-height:1.65;letter-spacing:-.01em;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--blue);color:#fff}
+.hand{font-family:var(--hand);font-size:26px;line-height:1.1;color:var(--blue);letter-spacing:0}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;font:400 24px/1 var(--disp);letter-spacing:.02em}
+.logo-fold{position:relative;width:26px;height:19px;margin-top:4px;background:var(--folder);border-radius:2px 5px 5px 5px;transition:transform .3s}
+.logo-fold::before{content:"";position:absolute;left:0;top:-5px;width:45%;height:7px;background:var(--folder);border-radius:3px 4px 0 0}
+.logo:hover .logo-fold{transform:rotate(-8deg)}
+.nav{display:flex;gap:clamp(14px,3vw,48px);font:600 15px var(--ui);letter-spacing:.08em;text-transform:uppercase}
+.nav a{position:relative;display:block;overflow:hidden;height:1.5em;line-height:1.5em}
+.nav a span{display:block;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.nav a span::after{content:attr(data-ko);display:block;font:700 16px/1.5em var(--ko);letter-spacing:0;text-align:center}
+.nav a:hover span,.nav a.on span{transform:translateY(-1.5em)}
+
+/* running header like a printed deck */
+.runhead{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--ink);font:600 11px var(--ui);letter-spacing:.14em;text-transform:uppercase}
+.runhead span:nth-child(2){color:var(--mute)}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,860px);padding:96px var(--pad) 48px;display:grid;grid-template-columns:1.05fr 1fr;column-gap:40px;align-items:center}
+.hero .runhead{grid-column:1/-1}
+.hero-l{align-self:center;position:relative;padding-top:40px}
+.script{font:600 15px var(--ui);letter-spacing:.14em;color:var(--mute)}
+.display{white-space:nowrap;font:400 clamp(66px,9.6vw,136px)/.9 var(--disp);letter-spacing:.005em;text-transform:uppercase;margin-top:10px}
+.display .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.lead{margin-top:24px;font-size:17px;line-height:1.75;color:#33322e}
+.lead b{background:linear-gradient(transparent 60%,var(--pink) 60%)}
+.select{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:14px 30px;border:1.5px solid var(--blue);background:#fff;font:700 15px var(--ui);letter-spacing:.12em;text-transform:uppercase;transition:background .25s,color .25s}
+.select i{position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid var(--blue)}
+.select i:nth-child(1){left:-5px;top:-5px}.select i:nth-child(2){right:-5px;top:-5px}.select i:nth-child(3){left:-5px;bottom:-5px}.select i:nth-child(4){right:-5px;bottom:-5px}
+.select .dim{position:absolute;left:50%;bottom:-30px;translate:-50%;font:600 11px var(--ui);letter-spacing:.02em;background:var(--blue);color:#fff;padding:2px 7px;border-radius:3px;white-space:nowrap;opacity:0;transition:opacity .25s}
+.select:hover{background:var(--blue);color:#fff}
+.select:hover .dim{opacity:1}
+.facts{display:flex;gap:28px;margin-top:56px;padding-top:16px;border-top:1px solid var(--rule)}
+.facts div{font:500 13px var(--ko);color:var(--mute)}
+.facts b{display:block;font:700 22px/1.2 var(--ko);color:var(--ink);letter-spacing:-.03em;margin-bottom:4px}
+
+.hero-r{position:relative;align-self:center;height:min(640px,72vh);min-height:480px}
+.blue-sq{position:absolute;left:21%;right:21%;top:12%;bottom:6%;background:var(--sky);border-radius:6px}
+.blue-sq::after{content:"";position:absolute;right:14px;bottom:10px;font:400 clamp(28px,3.4vw,52px)/1 var(--disp);color:var(--ink);letter-spacing:.01em}
+.cutout{position:absolute;z-index:3;left:50%;bottom:6%;height:84%;width:auto;max-width:none;translate:-50% 0;-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);transition:transform .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.cutout.fallback{height:70%;bottom:14%;aspect-ratio:4/5;object-fit:cover;background:#fff;padding:10px;rotate:-3deg}
+.hello-note{position:absolute;z-index:4;left:4%;top:-2%;rotate:-6deg;font-size:30px}
+.fold{position:absolute;z-index:4;width:104px;text-align:center;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.fold:hover{transform:translateY(-4px)}
+.fold .ic b{position:absolute;left:10px;bottom:8px;font:400 22px/1 var(--disp);color:rgba(27,27,29,.55)}
+.fold .ic{position:relative;height:82px;margin-top:12px;border-radius:4px 10px 10px 10px;background:var(--folder);box-shadow:inset 0 -14px 0 rgba(0,0,0,.06),0 8px 18px rgba(0,0,0,.12)}
+.fold .ic::before{content:"";position:absolute;left:0;top:-12px;width:46%;height:16px;background:var(--folder);border-radius:6px 8px 0 0;filter:brightness(.93)}
+.fold .ic::after{content:"";position:absolute;inset:12px 8px auto;height:58px;background:#fff;border-radius:3px;translate:0 -18px;z-index:-1;transition:translate .35s cubic-bezier(.2,.8,.2,1)}
+.fold span{display:block;margin-top:8px;font:500 13px var(--ui);background:var(--paper);border:1px solid var(--rule);padding:2px 8px;border-radius:4px;width:max-content;margin-inline:auto}
+.fcursor{position:absolute;z-index:5;pointer-events:none;display:flex;align-items:flex-start;gap:2px;animation:wander 9s ease-in-out infinite}
+.fcursor b{margin-top:16px;font:600 12px var(--ui);background:var(--orange);color:#fff;padding:3px 8px;border-radius:2px 8px 8px 8px}
+@keyframes wander{0%,100%{transform:translate(0,0)}30%{transform:translate(-120px,60px)}60%{transform:translate(-40px,150px)}80%{transform:translate(40px,40px)}}
+.note-hero{position:absolute;right:0;top:0;rotate:6deg}
+.doodle{position:absolute;pointer-events:none}
+
+.burger{display:none;width:40px;height:40px;flex-direction:column;justify-content:center;gap:6px;padding:0 9px}
+.burger i{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .2s}
+.top.open .burger i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.top.open .burger i:nth-child(2){opacity:0}
+.top.open .burger i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+/* sections */
+.hero,section{max-width:1280px;margin-inline:auto}
+.top{padding-inline:max(var(--pad),calc((100% - 1280px)/2 + var(--pad)))}
+section{padding:clamp(48px,6vw,80px) var(--pad)}
+.sec-title{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;margin-top:40px}
+.h2{font:400 clamp(64px,10vw,128px)/.86 var(--disp);text-transform:uppercase;letter-spacing:-.005em}
+.h2 em{font:italic 400 .62em/1 var(--serif);text-transform:none;color:var(--blue);letter-spacing:-.01em}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr;gap:28px;margin-top:56px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.03),0 10px 28px rgba(30,25,20,.06)}
+.intro-card{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:36px;align-items:end}
+.intro-card img{width:200px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:10px;background:var(--sky)}
+.intro-card .who{font:700 24px var(--ko);letter-spacing:-.03em;margin-bottom:14px}
+.intro-card .who~p{text-align:justify;text-align-last:left;word-break:keep-all}
+.intro-card .who span{font:500 13px var(--ui);letter-spacing:.04em;color:var(--mute);margin-left:10px}
+.intro-card p{color:#3a3934;line-height:1.75}
+.intro-card>div{padding-bottom:2px}
+.intro-card p+p{margin-top:2px}
+.facts-row{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border-top:1px solid var(--rule)}
+.facts-row div{padding-top:14px}
+.facts-row dt{font:600 11px var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.facts-row dd{font:600 15px var(--ko);margin-top:4px}
+.blue-card{background:var(--sky);color:var(--ink);border-color:var(--ink)}
+.wbar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid currentColor;font:500 12px var(--ui)}
+.wbar i{width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.35}
+.wbar span{margin-left:auto;opacity:.75}
+.intro{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:28px}
+.intro img{width:190px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:#fff;padding:8px;rotate:-2deg}
+.hi{display:inline-block;background:var(--ink);color:#fff;font:700 20px var(--ko);padding:6px 18px;border-radius:999px;letter-spacing:-.03em}
+.intro p{margin-top:14px;font-size:15.5px;color:#2f2f33}
+.intro .hand{color:#fff;margin-top:14px;font-size:24px}
+.circles{position:relative;height:340px}
+.circle{position:absolute;width:var(--s);aspect-ratio:1;border-radius:50%;background:#F1EEE8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .3s,color .3s}
+.circle:hover{transform:scale(1.07);background:var(--lime)}
+.circle b{font:400 clamp(38px,3.4vw,54px)/1 var(--disp);letter-spacing:0}
+.circle b sup{font:700 .4em var(--ui);vertical-align:top;margin-left:2px}
+.circle span{font-size:13px;margin-top:6px}
+.metrics{margin-top:18px;background:#fff;color:var(--ink);padding:18px 20px;border:1px solid var(--rule);border-radius:14px}
+.metrics h4,.mini-h{font:600 11px var(--ui);letter-spacing:.14em;text-transform:uppercase}
+.metrics h4{display:flex;justify-content:space-between;margin-bottom:8px}
+.metrics li{list-style:none;display:flex;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+.metrics li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pink);flex:none}
+.tl-wrap{margin-top:28px;display:grid;grid-template-columns:.8fr 1.2fr;gap:28px}
+.tl-wrap .lists{order:-1}
+.tl{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:22px 26px;border-bottom:1px solid var(--rule);align-content:center}
+.tl-wrap>.card{display:flex;flex-direction:column}.tl-wrap>.card>.tl{flex:1 1 auto;padding-top:30px;padding-bottom:30px}
+.tl:last-child{border:0}
+.tl .when{font:600 12px var(--ui);letter-spacing:.06em;color:var(--mute);padding-top:4px}
+.tl h3{font:700 20px var(--ko);letter-spacing:-.03em}
+.tl h3 small{font:500 13px var(--ko);color:var(--mute);margin-left:8px}
+.tl ul{margin-top:8px;padding-left:16px;color:#3a3934;font-size:15px}
+.tl .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:7px 14px;background:var(--folder);border-radius:99px;font:600 12px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);transition:background .2s,transform .2s}
+.tl .go:hover{background:var(--hover);transform:translateX(3px)}
+.lists{display:flex;flex-direction:column;gap:20px}
+.lists .card:last-child{flex:1;display:flex;flex-direction:column}.lists .card:last-child>div:last-child{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.lists .card{padding:20px 22px}
+.mini-h{color:var(--mute);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}
+.tags span{padding:3px 0}
+.tags span::before{content:"✳ ";color:var(--num)}
+.tags .br{flex-basis:100%;height:0}
+.mbr{display:none}
+.tl .mbk{display:block}.tl .mo{display:none}.tl .mo i{display:block;font-style:normal;color:var(--mute);font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.row:last-child{border:0}
+.row span:last-child{color:var(--mute);font:500 13px var(--ui);white-space:nowrap}
+details summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font:500 22px var(--ui);transition:rotate .3s}
+details[open] summary::after{rotate:45deg}
+details .mini-h{margin:0}
+
+/* work tabs : stacked blue folders */
+.tabs-wrap{position:sticky;top:64px;z-index:20;margin:56px calc(var(--pad)*-1) 0;padding:16px var(--pad) 0;background:var(--bg)}
+.tabs-wrap+.panels{margin-top:0}
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none;padding-top:10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;position:relative;display:flex;align-items:center;gap:10px;margin-right:-16px;padding:13px 34px 13px 18px;background:var(--c);color:#8a6f77;font:600 13px var(--ui);letter-spacing:.06em;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 100%,0 100%);border-radius:10px 0 0 0;transition:background .25s,color .25s}
+.tab:nth-child(odd){--c:var(--tab-a)}.tab:nth-child(even){--c:var(--tab-b)}
+.tab small{font:500 11px var(--ui);opacity:.7}
+.tab:focus{outline:none}.tab:focus-visible{outline:2px solid var(--folder);outline-offset:-2px}
+.tab .arr{opacity:.5;transition:translate .3s}
+.tab:hover{color:var(--ink)}
+.tab:hover .arr{translate:3px}
+.tab.on{--c:var(--panel);color:var(--ink);z-index:2}
+.panels{background:var(--panel);border-radius:0 14px 14px 14px;transition:background .35s;padding:clamp(24px,4vw,56px)}
+.panel{display:none}
+.panel.on{display:block;animation:fade .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}}
+.p-head{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:end;padding-bottom:4px;margin-bottom:40px;position:relative}
+.p-head h3{font:400 clamp(40px,4.4vw,56px)/1 var(--disp);text-transform:uppercase;letter-spacing:.01em}
+.p-head h3 em{display:block;margin-top:10px;font:600 16px/1.4 var(--ko);font-style:normal;text-transform:none;letter-spacing:-.02em;color:var(--mute)}
+.p-head p{color:#3a3934}
+.p-head p .pbr{display:none}
+.p-head .role{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.p-head .role span{padding:5px 12px;font:600 11px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:#6b5f63;background:#fff;border:1px solid var(--rule);border-radius:99px}
+.p-head .hand{position:absolute;right:0;top:-10px;rotate:4deg}
+.uni-title{margin-top:56px;margin-bottom:20px}
+.uni-head{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:start;margin:40px 0 16px}
+.uni-head .un{font:400 34px/1 var(--disp);color:var(--num)}
+.uni-head h4{font:700 19px var(--ko);letter-spacing:-.03em}
+.uni-head p{margin-top:6px;font-size:15px;color:#3a3934;max-width:720px}
+.uni-head small{font:600 11px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-top:6px;white-space:nowrap}
+.sub{display:flex;align-items:baseline;gap:14px;margin:64px 0 20px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.sub b{font:700 18px var(--ko);letter-spacing:-.03em}
+.sub .n{font:italic 400 26px/1 var(--serif);color:var(--blue)}
+.sub small{margin-left:auto;font:500 12px var(--ui);color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.item{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line-2);border-radius:10px;cursor:zoom-in}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.item:hover img{transform:scale(1.04)}
+.item .cap{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:baseline;gap:8px;background:var(--paper);color:var(--ink);border-top:1px solid var(--ink);padding:8px 14px;font:600 13px var(--ui);letter-spacing:.04em;transform:translateY(101%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.item .cap small{font:500 12px var(--ko);opacity:.85}
+.item:hover .cap{transform:none}
+.item .cap{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-content:flex-start;gap:10px}
+.item .cap small{overflow:hidden;text-overflow:ellipsis}
+.ratio-a4l img{aspect-ratio:1.414}.ratio-wk img{aspect-ratio:16/9;object-position:50% 40%}.ratio-45 img{aspect-ratio:4/5}.ratio-169 img{aspect-ratio:16/9}
+.placeholder{position:relative;border:1.5px dashed var(--blue);padding:36px 40px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:#F4F8FF}
+.placeholder .fold{position:static;width:96px;cursor:default}
+.placeholder h4{font:700 21px var(--ko);letter-spacing:-.03em}
+.placeholder p{color:#3a3934;margin-top:6px}
+
+.browser{display:block;border:1px solid var(--ink);background:#fff;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.browser:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--lilac)}
+.browser .wbar{border-color:var(--ink)}
+.browser .wbar span{margin:0 auto;opacity:1;border:1px solid var(--rule);border-radius:999px;padding:1px 14px;font-size:11px}
+.browser .shot{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--ink)}
+.browser .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 3s ease}
+.browser:hover .shot img{object-position:bottom}
+.browser .meta{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.browser .meta b{font:700 17px var(--ko)}
+.browser .meta small{display:block;font-size:13px;color:var(--mute)}
+.browser .meta i{font:normal 600 12px var(--ui);letter-spacing:.08em;color:var(--blue)}
+
+.char{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.stage{position:relative;aspect-ratio:1;overflow:hidden;display:grid;place-items:center;background:var(--sky);cursor:ew-resize}
+.stage.pk{background:#FBE1EA}.stage.or{background:#FFE7D4}
+.stage img{width:80%;height:80%;object-fit:contain;pointer-events:none}
+.stage .hand{position:absolute;left:18px;top:14px;color:var(--ink)}
+.stage .nm{position:absolute;right:16px;bottom:8px;font:400 clamp(40px,5vw,72px)/1 var(--disp);color:var(--ink);opacity:.9}
+.char-info h4{font:700 24px var(--ko);letter-spacing:-.03em}
+.char-info p{color:#3a3934;margin-top:10px}
+.palette{display:flex;margin-top:18px;border:1px solid var(--ink);width:max-content}
+.palette i{width:64px;height:44px;display:flex;align-items:flex-end;padding:3px 5px;font:normal 500 9px var(--ui);color:rgba(0,0,0,.55)}
+.minis{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:22px}
+.minis button{aspect-ratio:1;background:#fff;border:1px solid var(--rule);overflow:hidden;transition:border-color .2s,transform .3s}
+.minis button:hover,.minis button.on{border-color:var(--blue);transform:translateY(-4px)}
+.minis img{width:100%;height:100%;object-fit:contain;padding:6px}
+
+.chars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.char-card .item{aspect-ratio:4/5;display:grid;place-items:center;border:0}
+.char-card .item img{width:90%;height:90%;object-fit:contain}
+.char-card .item img.fill{width:100%;height:100%;object-fit:cover}
+.char-card .item img.small{width:54%;height:54%}
+.char-card .item{border:1px solid var(--rule)}
+.char-card .ct{display:flex;align-items:center;gap:10px;margin-top:18px;height:28px}
+.char-card .cn{font:400 26px/1 var(--disp);color:var(--num);padding-top:2px}
+.char-card h4{font:700 18px/1 var(--ko);letter-spacing:-.03em}
+.char-card p{margin-top:12px;font-size:14.5px;color:#3a3934}
+.char-card .sw{display:flex;gap:6px;margin-top:14px}
+.char-card .sw i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+.sites{margin-top:40px;padding:26px 28px;background:#fff;border:1px solid var(--rule);border-radius:14px}
+.sites-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.sites-head b{font:400 26px/1 var(--disp);text-transform:uppercase;letter-spacing:.01em}
+.sites-head span{font:600 12px var(--ui);letter-spacing:.06em;color:var(--mute)}
+.sites-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:18px}
+.site-y{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.site-y b{font:400 30px/1 var(--disp);color:var(--num)}
+.site-y span{font:600 12px var(--ko);color:var(--mute)}
+.site-col ul{list-style:none}
+.site-col li{display:grid;grid-template-columns:40px auto 1fr;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.site-col li em{font:normal 500 12px var(--ui);color:var(--mute)}
+.site-col li b{font:700 12.5px var(--ui);letter-spacing:.02em;white-space:nowrap}
+.site-col li span{color:#4a4945}
+.sites.wk{margin:0}
+.wk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:18px}
+.wk .site-col li{grid-template-columns:1fr;gap:2px;padding:7px 0}
+.wk .site-col li b{font:700 14px var(--ko);letter-spacing:-.02em}
+.wk-note{margin-top:16px;font-size:13px;color:var(--mute)}
+.wk-photos{grid-template-columns:repeat(2,1fr);gap:16px}
+.track.wide .item{flex:0 0 clamp(280px,44vw,540px)}.track.wide .item img{aspect-ratio:1.415;object-fit:cover}
+.follow-bar{margin-bottom:24px}
+.fb-stats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--rule);border-radius:14px}
+.fb-stats li{padding:22px 0;text-align:center}
+.fb-stats li+li{border-left:1px solid var(--line)}
+.fb-stats b{display:block;font:800 28px/1 var(--ko);letter-spacing:-.03em}
+.fb-stats span{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+.fb-cap{margin-top:10px;font-size:12.5px;color:var(--mute);text-align:right}
+.docs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.doc{position:relative;display:flex;flex-direction:column;cursor:pointer;background:#fff;border:1px solid var(--line-2);border-radius:10px;overflow:hidden;transition:box-shadow .3s}
+.doc img{aspect-ratio:1.414;height:auto!important;border-bottom:1px solid var(--line)}
+.doc figcaption{position:relative;padding:12px 14px 14px}
+.doc figcaption b{display:block;font:400 17px/1 var(--disp);letter-spacing:.02em}
+.doc figcaption span{display:block;margin-top:6px;font-size:13px;color:#4a4945}
+.doc figcaption em{position:absolute;right:12px;top:12px;font:normal 600 11px var(--ui);color:var(--mute)}
+.doc:hover{box-shadow:0 10px 24px rgba(30,25,20,.10)}
+.viewer{position:fixed;inset:0;z-index:90;background:rgba(251,249,248,.97);backdrop-filter:blur(6px);overflow-y:auto;display:none;padding:0 var(--pad) 60px}
+.viewer.on{display:block;animation:fade .3s}
+.vw-bar{position:sticky;top:0;z-index:2;display:flex;align-items:baseline;gap:14px;max-width:1280px;margin:0 auto;padding:22px 0 16px;background:rgba(251,249,248,.97);border-bottom:1px solid var(--rule)}
+.vw-bar b{font:400 26px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase}
+.vw-bar span{font-size:13px;color:var(--mute)}
+.vw-x{margin-left:auto;width:40px;height:40px;border-radius:50%;background:#fff;border:1px solid var(--rule);font:600 15px var(--ui)}
+.vw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1280px;margin:20px auto 0}
+.vw-grid{align-items:start}.vw-grid .item img{height:auto}
+.vw-grid .item em{position:absolute;left:8px;top:8px;font:normal 600 11px var(--ui);background:rgba(255,255,255,.9);padding:2px 8px;border-radius:99px}
+.lb{z-index:120}
+.carousel{position:relative}
+.carousel+.carousel{margin-top:36px}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;cursor:grab;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track .item{flex:0 0 clamp(220px,22vw,300px);scroll-snap-align:start}
+.track .item img{aspect-ratio:4/5;pointer-events:none}
+.track.nat .item{flex:0 0 auto}.track.nat .item img{height:clamp(200px,24vw,320px);width:auto;aspect-ratio:auto;object-fit:contain}
+
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.reel{position:relative;overflow:hidden;background:var(--ink);aspect-ratio:9/16;cursor:pointer;border-radius:14px}
+.reel video,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel .rk{position:absolute;left:12px;top:12px;z-index:2;font:600 11px var(--ui);letter-spacing:.08em;color:var(--ink);background:rgba(255,255,255,.92);padding:5px 10px;border-radius:999px}
+.reel .pl{position:absolute;right:12px;top:12px;z-index:2;font:600 11px var(--ui);letter-spacing:.08em;color:#fff;background:rgba(0,0,0,.35);padding:5px 10px;border-radius:999px;transition:opacity .3s}
+.reel.playing .pl{opacity:0}
+.reel .info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:48px 16px 16px;background:linear-gradient(transparent,rgba(10,12,20,.88));color:#fff}
+.reel .info b{display:block;font:800 32px/1 var(--ko);letter-spacing:-.03em}
+.reel .info b small{font:700 18px var(--ko);margin-left:3px;opacity:.85}
+.reel .info span{display:block;font-size:14px;margin-top:6px}
+.reel .info em{font-style:normal;display:flex;gap:12px;font:500 12px var(--ui);color:#E8E4DA;margin-top:6px}
+.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.thumbs .item img{aspect-ratio:9/16}
+.note{margin-top:16px;font-size:14px;color:var(--mute)}
+.note b{color:var(--ink);font-weight:700}
+.copy-rule{display:grid;grid-template-columns:repeat(3,1fr);margin-top:22px;border:1px solid var(--ink)}
+.copy-rule div{padding:18px 20px;border-right:1px solid var(--ink)}
+.copy-rule div:last-child{border:0}
+.copy-rule b{font:italic 400 30px/1 var(--serif);color:var(--blue)}
+.copy-rule p{font-size:14px;margin-top:6px;color:#3a3934}
+
+/* contact */
+#contact{position:relative}
+.contact{display:grid;grid-template-columns:1fr 440px;gap:48px;align-items:center;margin-top:40px}
+.contact .h2{margin:0}
+.contact-lead{margin-top:22px;font-size:18px;line-height:1.7;color:#3a3934}
+.c-card{padding:8px 26px 24px}
+.c-card .row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.c-card .row span{font:600 11px var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.c-card .row b{font:600 15px var(--ui);color:var(--ink)}
+.copy{margin-top:18px;width:100%;padding:14px;background:var(--panel);border:1px solid var(--btn-line);border-radius:10px;font:600 13px var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);transition:background .25s}
+.copy em{font-style:normal}
+.copy:hover{background:var(--folder)}
+.foot{display:flex;justify-content:space-between;margin-top:56px;padding-top:14px;border-top:1px solid var(--rule);font:500 12px var(--ui);letter-spacing:.08em;text-transform:uppercase}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(15,18,28,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
+.lb.on{display:flex;animation:fade .3s}
+.lb img{max-height:100%;max-width:100%;object-fit:contain}
+.lb button{position:absolute;width:48px;height:48px;background:var(--paper);color:var(--ink);font:600 18px var(--ui)}
+.lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%;translate:0 -50%}.lb .nx{right:12px;top:50%;translate:0 -50%}
+.lb .count{position:absolute;bottom:18px;left:50%;translate:-50%;color:#fff;font:500 13px var(--ui)}
+
+/* figma-like cursor */
+.cursor{position:fixed;z-index:200;left:0;top:0;pointer-events:none;display:none;align-items:flex-start;gap:2px}
+.cursor b{margin-top:16px;font:600 11px var(--ui);letter-spacing:.06em;background:var(--blue);color:#fff;padding:3px 8px;border-radius:2px 8px 8px 8px;transition:background .2s}
+.cursor.on b{background:var(--orange)}
+@media (hover:hover) and (pointer:fine){.cursor{display:flex}}
+
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr}
+  .hero-r{height:540px;margin-top:40px}
+  .about,.tl-wrap,.p-head,.char{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .g4,.g5{grid-template-columns:repeat(2,1fr)}.g3,.reels{grid-template-columns:repeat(2,1fr)}
+  .thumbs{grid-template-columns:repeat(4,1fr)}
+  .p-head .hand{display:none}
+}
+@media (max-width:600px){
+  .uni-head{grid-template-columns:auto 1fr;grid-template-areas:"un sm" "bd bd";gap:12px;align-items:center}.uni-head .un{grid-area:un}.uni-head small{grid-area:sm;padding:0}.uni-head>div{grid-area:bd}.uni-head p{font-size:14.5px}
+  .intro-card{grid-template-columns:1fr;padding:28px 22px;gap:24px;text-align:center;justify-items:center}.intro-card img{width:180px}.intro-card .who span{display:block;margin:6px 0 0}.intro-card p{font-size:14.5px;word-break:keep-all}.intro-card p+p{margin-top:14px}.facts-row{grid-template-columns:1fr 1fr;gap:10px}
+  .nav{gap:14px;font-size:12px}
+  .runhead span:nth-child(2){display:none}
+  .facts{gap:18px;flex-wrap:wrap}
+  .hero-r{height:460px;min-height:0}
+  .fold{width:84px}.fold .ic{height:62px}
+  .hero-r{margin-inline:18px}
+  .select{padding:10px 20px;font-size:12px;gap:8px;margin-top:24px}
+  .intro{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr;gap:10px}
+  .tl-wrap>.card>.tl{padding:34px 22px}
+  .tl ul{margin-top:14px;font-size:15px;line-height:1.6;letter-spacing:-.02em;padding-left:16px}.tl li br{display:none}
+  .tl-wrap>.card>.tl{padding-inline:22px}.tl li+li{margin-top:3px}
+  .tl .go{margin-top:20px}
+  .g2,.g3,.chars,.copy-rule{grid-template-columns:1fr}
+  .reels{grid-template-columns:repeat(2,1fr);gap:10px}
+  .reel .rk,.reel .pl{top:8px;font-size:9.5px;padding:4px 7px}.reel .rk{left:8px}.reel .pl{right:8px}
+  .reel .info{padding:36px 10px 10px}.reel .info b{font-size:22px}.reel .info b small{font-size:13px}.reel .info span{font-size:12px;margin-top:4px}.reel .info em{gap:6px;font-size:10px;flex-wrap:wrap}
+  .copy-rule div{border-right:0;border-bottom:1px solid var(--ink)}
+  .thumbs{grid-template-columns:repeat(3,1fr)}
+  .placeholder{grid-template-columns:1fr;padding:24px}
+  .lb{padding:70px 10px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media (max-width:760px){
+  .burger{display:flex}
+  .nav{position:fixed;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px var(--pad) 18px;background:#fff;border-bottom:1px solid var(--rule);box-shadow:0 12px 24px rgba(0,0,0,.06);transform:translateY(-8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+  .top.open .nav{transform:none;opacity:1;pointer-events:auto}
+  .nav a{height:auto;line-height:1;padding:14px 0;font-size:16px;border-bottom:1px solid var(--line);overflow:visible}
+  .nav a:last-child{border:0}
+  .nav a span{transform:none!important}
+  .nav a span::after{display:inline;margin-left:10px;font-size:14px;color:var(--mute);font-weight:500}
+}
+@media (max-width:760px){
+  .tabs-wrap{padding-top:10px;padding-bottom:10px}
+  .tabs-wrap{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);padding-bottom:0}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 0;padding-top:6px;overflow:visible}
+  .tab{margin-right:-10px;padding:11px 22px 11px 12px;font-size:11px;letter-spacing:.03em;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 100%,0 100%)}
+  .tab:nth-child(3n){margin-right:0;clip-path:none;border-radius:10px 10px 0 0}
+  .panels{border-radius:0 0 14px 14px}
+  .tab small,.tab .arr{display:none}
+  .p-head p br{display:none}
+  .tags .br{display:none}
+  .mbr{display:inline}
+  .tl .mb{display:list-item;margin-top:3px}
+  .tl .pc{display:none}.tl .mo{display:block;margin-top:2px}
+  .p-head .role{gap:5px}.p-head .role span{padding:4px 9px;font-size:10px;letter-spacing:.05em}
+  .p-head p .pbr{display:block;height:10px}
+}
+@media (max-width:900px){.sites-grid{grid-template-columns:1fr}.sites-head{flex-direction:column}}
+@media (max-width:900px){.wk-grid{grid-template-columns:1fr}.wk .site-col li{grid-template-columns:1fr;gap:2px}}
+@media (max-width:600px){.wk-photos{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .fb-stats{grid-template-columns:1fr;padding:6px 20px}
+  .fb-stats li{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;padding:15px 0;text-align:left}
+  .fb-stats li+li{border-left:0;border-top:1px solid var(--line)}
+  .fb-stats b{font-size:22px}
+  .fb-stats span{margin:0;font-size:13.5px}
+  .fb-cap{text-align:left;font-size:12px}
+}
+@media (max-width:900px){.docs{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.vw-grid{grid-template-columns:repeat(2,1fr)}}
+
+#sites li,.wk-grid li{display:block;padding:7px 0}#sites li b,.wk-grid li b{display:block;white-space:normal;font:700 13.5px/1.45 var(--ko);letter-spacing:-.01em}#sites li span,.wk-grid li span{display:block;font-size:12.5px;line-height:1.5;color:var(--mute)}
+.links li{display:block;padding:7px 0}.links li b{white-space:normal;font:600 13.5px/1.45 var(--ko);letter-spacing:-.01em}
+.char-card .ct{height:auto;align-items:flex-start}.char-card h4{line-height:1.4}.char-card .cn{padding-top:4px}.char-card p.aw-meta{margin-top:8px;font:600 12.5px var(--ko);color:var(--mute)}
+.logo-ko{font:800 19px/1 var(--ko);letter-spacing:-.03em}
+.brandline{margin-top:14px;font:500 15px var(--ko);color:var(--mute)}.brandline b{color:var(--ink);background:linear-gradient(transparent 60%,var(--pink) 60%)}
+.intro-card .hobby{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:12px}.intro-card .hobby img{width:64px;height:64px;aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:10px}
+.c-label{margin:22px 0 10px;font:600 13px var(--ko);color:var(--mute)}
+.lic{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.lic-item .item{background:#F7F5F2;border-radius:10px;overflow:hidden;cursor:zoom-in}.lic-item img{width:100%;aspect-ratio:3/4;object-fit:contain;display:block}.lic-item .lic-cap{padding:8px 2px 0}.lic-item b{display:block;font:700 13.5px/1.4 var(--ko)}.lic-item span{display:block;font-size:12px;line-height:1.45;color:var(--mute)}
+@media (max-width:900px){.lic{grid-template-columns:repeat(2,1fr)}}
+.links li a{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.links li a:hover b{text-decoration:underline;text-underline-offset:3px}.links li a span{color:var(--mute)}
+.yt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.yt{display:block}.yt-img{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:var(--sky)}
+.yt-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.yt:hover img{transform:scale(1.04)}
+.yt-img i{position:absolute;inset:auto auto 10px 10px;font:700 12px var(--ui);font-style:normal;background:#fff;padding:3px 9px;border-radius:999px}
+.yt b{display:block;margin-top:8px;font:600 14px/1.45 var(--ko)}
+@media(max-width:900px){.yt-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>
+/* 사진이 없을 때 회색 칸으로 대신 보여 주기 */
+document.addEventListener('error', e => {
+  const t = e.target;
+  if (t.tagName === 'IMG' && !t.dataset.ph) { t.dataset.ph = 1; t.src = 'assets/placeholder.svg'; }
+}, true);
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="처음으로"><span class="logo-fold"></span><span class="logo-ko">나들AI관광연구소</span></a>
+  <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="nav"><a href="#work"><span data-ko="프로젝트">Projects</span></a><a href="#about"><span data-ko="소개">About me</span></a><a href="#contact"><span data-ko="연락처">Contact</span></a></nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-l">
+    <p class="script">SUJIN KIM — 2026</p>
+    <h1 class="display">Portfolio</h1>
+    <p class="lead">AI로 일하는<br>로컬관광·MICE 기획자 김수진입니다.</p>
+    <p class="brandline"><b>나들AI관광연구소</b> 설립 준비 중</p>
+    <div class="facts"><div><b>2023 —</b>전북 현장 활동</div><div><b>15</b>수상</div><div><b>Boardtrip</b>블로그 취재 기록</div></div>
+    <a class="select" href="#work"><i></i><i></i><i></i><i></i>View projects ↓</a>
+  </div>
+  <div class="hero-r" id="desk">
+    <img class="cutout" src="assets/profile_cut.png" alt="">
+    <button class="fold l" data-tab="interior" style="left:2%;top:4%;rotate:-6deg"><div class="ic"><b>01</b></div><span>로컬관광·MICE</span></button>
+    <button class="fold l" data-tab="editorial" style="left:-2%;top:38%;rotate:4deg"><div class="ic"><b>02</b></div><span>기획·운영</span></button>
+    <button class="fold l" data-tab="web" style="left:6%;top:72%;rotate:-3deg"><div class="ic"><b>03</b></div><span>콘텐츠·취재</span></button>
+    <button class="fold r" data-tab="character" style="right:0;top:10%;rotate:5deg"><div class="ic"><b>04</b></div><span>대표 수상</span></button>
+    <button class="fold r" data-tab="sns" style="right:5%;top:44%;rotate:-5deg"><div class="ic"><b>05</b></div><span>AI 교육·컨설팅</span></button>
+    <button class="fold r" data-tab="video" style="right:-1%;top:76%;rotate:3deg"><div class="ic"><b>06</b></div><span>영상·숏폼</span></button>
+    <button class="fold l" data-tab="license" style="left:38%;top:86%;rotate:-2deg"><div class="ic"><b>07</b></div><span>자격·수료</span></button>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="sec-title reveal"><h2 class="h2">Projects</h2></div>
+
+  <div class="tabs-wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="interior"><small>01</small><span class="nm">로컬관광·MICE</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="editorial"><small>02</small><span class="nm">기획·운영</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="web"><small>03</small><span class="nm">콘텐츠·취재</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="character"><small>04</small><span class="nm">대표 수상</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="sns"><small>05</small><span class="nm">AI 교육·컨설팅</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="video"><small>06</small><span class="nm">영상·숏폼</span><span class="arr">→</span></button>
+      <button class="tab" data-tab="license"><small>07</small><span class="nm">자격·수료</span><span class="arr">→</span></button>
+    </div>
+  </div>
+
+  <div class="panels">
+  <div class="panel on" id="p-interior">
+    <div class="p-head">
+      <h3><span class="nm">로컬관광·MICE</span><em>전북 곳곳을 직접 다니며 쌓은 관광·MICE 기록</em></h3>
+      <div><div class="role"><span>로컬관광</span><span>MICE</span><span>유니크베뉴</span></div><p>2023년부터 완주, 익산, 전주, 부안 현장을 직접 취재하며 지역의 매력을 콘텐츠로 만들어 왔습니다. 2025년에는 전북 MICE 서포터즈로 유니크베뉴와 컨벤션을 공부하고, 전북을 알리는 숏폼으로 코리아 영마이스 앰배서더 총회 대상을 받았습니다. 지금은 경희대학교 관광대학원 컨벤션전시경영학과에서 MICE를 공부하고 있습니다.</p></div>
+    </div>
+    <div class="grid g2" data-gallery="g1"></div>
+    <div class="sites">
+      <div class="sites-head"><b>Project timeline</b><span>2023 — 2026</span></div>
+      <div class="sites-grid" id="sites"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-editorial">
+    <div class="p-head">
+      <h3><span class="nm">기획·운영</span><em>축제·사업·정책 현장을 직접 운영합니다</em></h3>
+      <div><div class="role"><span>축제·행사 운영</span><span>청년정책</span><span>창업지원</span></div><p>부안 창업지원사업 담당자로 사업을 운영했고, 근대역사문화축제 서포터즈 운영을 맡았습니다. 전북청년축제와 완주청년맥주축제, 별담 청년제에서 부스를 기획하고 운영했으며, 전북청년정책참여단과 완주청년정책이장단에서 분과장으로 청년정책을 제안했습니다.</p></div>
+    </div>
+    <div class="sites wk">
+      <div class="sites-head"><b>Projects &amp; Work</b><span>2023 — 2026</span></div>
+      <div class="wk-grid">
+        <div class="site-col"><div class="site-y"><b>01</b><span>행사·축제 운영</span></div><ul>
+          <li><b>2024 근대역사문화축제</b><span>서포터즈 운영 담당</span></li>
+          <li><b>2024 전북특별자치도 청년축제</b><span>서포터즈 기획 참여, 전북청년허브센터 부스 운영 · 도지사상</span></li>
+          <li><b>완주청년맥주축제 · 치맥하삼례</b><span>홍보, 먹거리 부스 운영</span></li>
+          <li><b>2026 전북 별담 청년제</b><span>AI 라운지 기획, 2번 부스 운영</span></li>
+        </ul></div>
+        <div class="site-col"><div class="site-y"><b>02</b><span>청년정책·거버넌스</span></div><ul>
+          <li><b>전북청년정책참여단</b><span>금융·복지·문화 분과장, 정책 제안 · 도의회 의장상</span></li>
+          <li><b>완주청년정책이장단</b><span>2025 서기·블로그 운영, 2026 홍보분과장</span></li>
+          <li><b>G타운 청년 거버넌스</b><span>농생명 ICT 분과 · 우수활동가상</span></li>
+          <li><b>W:PLAN 여성청년MICE동아리</b><span>2025 동아리장</span></li>
+        </ul></div>
+        <div class="site-col"><div class="site-y"><b>03</b><span>창업·사업 운영</span></div><ul>
+          <li><b>부안 창업지원사업</b><span>2024.04 — 12 사업 담당자</span></li>
+          <li><b>모두의창업 2차</b><span>2026 1라운드 통과</span></li>
+          <li><b>로컬비즈니스모델스쿨 in 순창</b><span>지역문제 해결 창업 해커톤, 발표</span></li>
+          <li><b>aT ‘식품외식․푸드테크 기술사업화 교육 성과공유대회’</b><span>2025 대상 · 농림축산식품부장관상</span></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="grid wk-photos" data-gallery="g2" style="margin-top:24px"></div>
+  </div>
+
+  <div class="panel" id="p-web">
+    <div class="p-head">
+      <h3><span class="nm">콘텐츠·취재</span><em>직접 가서 보고, 듣고, 씁니다 — 블로그 Boardtrip</em></h3>
+      <div><div class="role"><span>취재·인터뷰</span><span>블로그</span><span>홍보물 디자인</span></div><p>서포터즈와 리뷰단으로 사회적기업, 청년사업가, 축제와 공연 현장을 취재하고 블로그 Boardtrip에 기록했습니다. 썸네일과 카드뉴스, 행사 홍보물도 직접 만듭니다. 제목을 누르면 원문으로 이동합니다.</p></div>
+    </div>
+    <div class="wk-grid" style="margin-bottom:8px">
+      <div class="site-col"><div class="site-y"><b>01</b><span>행사 홍보물</span></div><ul>
+        <li><b>X배너 · 포스터 · 폼보드</b><span>행사장·체험부스 인쇄물을 기획부터 디자인까지 만듭니다.</span></li>
+        <li><b>부스 홍보 배너</b><span>행사 성격에 맞춘 현수막과 배너 문구, 디자인</span></li>
+      </ul></div>
+      <div class="site-col"><div class="site-y"><b>02</b><span>SNS · 블로그</span></div><ul>
+        <li><b>블로그 썸네일</b><span>취재 글마다 제목이 한눈에 들어오는 썸네일을 만듭니다.</span></li>
+        <li><b>카드뉴스</b><span>행사·정책·업체 소개를 카드 형식으로 정리합니다.</span></li>
+      </ul></div>
+      <div class="site-col"><div class="site-y"><b>03</b><span>웹 · 캐릭터</span></div><ul>
+        <li><b>웹사이트</b><span>소개·포트폴리오 웹사이트를 AI 도구로 만듭니다.</span></li>
+        <li><b>AI 캐릭터 · 굿즈 시안</b><span>AI로 캐릭터와 굿즈 아이디어를 시각화합니다.</span></li>
+      </ul></div>
+    </div>
+    <div class="sites">
+      <div class="sites-head"><b>Blog &amp; Press</b><span>blog.naver.com/boardtrip</span></div>
+      <div class="sites-grid links" id="links"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-character">
+    <div class="p-head">
+      <h3><span class="nm">대표 수상</span><em>현장에서 인정받은 기록</em></h3>
+      <div><div class="role"><span>MICE</span><span>청년정책</span><span>콘텐츠</span></div><p>기획하고 실행한 일이 전국 무대와 지역에서 인정받았습니다. 상장을 누르면 크게 볼 수 있습니다.</p></div>
+    </div>
+    <div class="chars">
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="0" style="background:#F7F5F2"><img src="assets/awards/aw_07.webp" alt="농림축산식품부장관 상장 · 식품외식·푸드테크 기술사업화 교육 성과공유대회 대상" loading="lazy"></figure>
+        <div class="ct"><span class="cn">01</span><h4>aT ‘식품외식․푸드테크 기술사업화 교육 성과공유대회’ 대상</h4></div><p class="aw-meta">2025.10.30 · 농림축산식품부장관</p><p>한국농수산대학교 그린그로우 팀으로 식품외식·푸드테크 기술사업화 교육에 참여해, 성과공유대회 기술화 부문에서 대상(농림축산식품부장관상)을 받았습니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="1" style="background:#F7F5F2"><img src="assets/awards/aw_01.webp" alt="2025 코리아 영마이스 앰배서더 총회 숏폼 챌린지 대상 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">02</span><h4>2025 코리아 영마이스 앰배서더 총회 숏폼 챌린지 대상</h4></div><p class="aw-meta">2025.08.20 · (사)한국MICE협회</p><p>전북특별자치도문화관광재단 마이스 서포터즈 '마이스어스' 팀으로 전북의 유니크베뉴·컨벤션·관광지를 알리는 숏폼을 기획·제작해, 전국 관광기관이 참여한 숏폼 챌린지에서 대상을 받았습니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="2" style="background:#F7F5F2"><img src="assets/awards/aw_02.webp" alt="전북특별자치도의회 의장 표창 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">03</span><h4>전북특별자치도의회 의장 표창</h4></div><p class="aw-meta">2026.12.04 · 전북특별자치도의회</p><p>「전북 별담 청년제」를 맞아, 청년의 꿈을 응원하고 청년 정책 활성화에 기여한 공로로 받은 표창입니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="3" style="background:#F7F5F2"><img src="assets/awards/aw_03.webp" alt="전북특별자치도지사 표창 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">04</span><h4>전북특별자치도지사 표창</h4></div><p class="aw-meta">2024.10.28 · 전북특별자치도</p><p>2024 전북특별자치도 청년축제 서포터즈로 청년정책 홍보활동과 청년 권익 증진에 앞장선 공로로 받은 표창입니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="4" style="background:#F7F5F2"><img src="assets/awards/aw_04.webp" alt="2025 전북 청년 MICE 서포터즈 1기 성과우수상 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">05</span><h4>2025 전북 청년 MICE 서포터즈 1기 성과우수상</h4></div><p class="aw-meta">2025.12.12 · 전북특별자치도문화관광재단</p><p>활동 기간 동안 서포터즈 임무를 성실히 수행하고, 창의적인 홍보 활동으로 전북 MICE 산업 활성화에 기여해 받은 상입니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="5" style="background:#F7F5F2"><img src="assets/awards/aw_05.webp" alt="익산 다다영등 e로우미 최우수 서포터즈 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">06</span><h4>익산 다다영등 e로우미 최우수 서포터즈</h4></div><p class="aw-meta">2023.11.27 · 익산시 상권활성화사업단</p><p>2023 다다영등 e로우미(청년서포터즈)로 상권 홍보 활동을 성실히 수행해 최우수 서포터즈로 선정되었습니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="6" style="background:#F7F5F2"><img src="assets/awards/aw_06.webp" alt="전북콘텐츠기업지원센터 서포터즈 1기 우수 서포터즈 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">07</span><h4>전북콘텐츠기업지원센터 서포터즈 1기 우수 서포터즈</h4></div><p class="aw-meta">2023.10.06 · (재)전라북도콘텐츠융합진흥원</p><p>서포터즈 1기로 활동하며 전북과 콘텐츠 기업을 알리는 홍보 콘텐츠를 제작해 우수한 성과를 거두었습니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" data-key="chars" data-i="7" style="background:#F7F5F2"><img src="assets/awards/aw_08.webp" alt="2025 전북권 대학 연합 창업아이디어 경진대회 최우수상 상장" loading="lazy"></figure>
+        <div class="ct"><span class="cn">08</span><h4>2025 전북권 대학 연합 창업아이디어 경진대회 최우수상</h4></div><p class="aw-meta">2025.11.03 · (재)전북창조경제혁신센터</p><p>국립한국농수산대학교 그린그로우 팀으로 창업 아이디어를 발굴해, 전북권 대학 연합 창업아이디어 경진대회에서 최우수상을 받았습니다.</p>
+      </article>
+      <article class="char-card reveal">
+        <figure class="item" style="background:#F7F5F2"><div style="aspect-ratio:848/1200;display:flex;align-items:center;justify-content:center;font:600 14px var(--ko);color:#ABABAB;letter-spacing:.04em">상장 사진 준비 중</div></figure>
+        <div class="ct"><span class="cn">09</span><h4>G타운 청년 거버넌스 우수활동가상</h4></div><p class="aw-meta">2026 · 농생명 ICT 분과</p><p>G타운 청년 거버넌스 농생명 ICT 분과에서 활동하며 우수활동가상을 받았습니다.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="panel" id="p-sns">
+    <div class="p-head">
+      <h3><span class="nm">AI 교육·컨설팅</span><em>현장에서 AI를 쓰게 만드는 일</em></h3>
+      <div><div class="role"><span>AI 활용 교육</span><span>AI 마케팅 컨설팅</span><span>로컬브랜딩</span></div><p>AI디지털배움터에서 시니어, 장애인, 기관을 찾아가 AI 교육을 도왔고, 남원 사회적기업을 방문해 AI 마케팅 컨설팅을 진행했습니다. 완주 로컬브랜딩에서는 주민 이야기를 듣고 굿즈 아이디어로 만들었고, 해봄교육공동체에서는 경로당과 노인복지회관에서 세대공감 MZ 푸드교실을 운영했습니다.</p></div>
+    </div>
+    <div class="c-label">남원 사회적기업 AI 마케팅 컨설팅 현장</div>
+    <div class="carousel"><div class="track nat" data-gallery="c1"></div></div>
+  </div>
+
+  <div class="panel" id="p-license">
+    <div class="p-head">
+      <h3><span class="nm">자격·수료</span><em>배운 것을 증명하는 기록</em></h3>
+      <div><div class="role"><span>자격증</span><span>수료증</span></div><p>창업·AI·축제 안전 자격과 컴퓨터 국가기술자격, 관광·MICE·식품·마케팅 교육 과정의 수료증입니다. 생년월일과 자격번호 같은 개인정보는 가렸습니다. 사진을 누르면 크게 볼 수 있습니다.</p></div>
+    </div>
+    <div class="c-label">자격증</div>
+    <div class="lic">
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="0"><img src="assets/licenses/lc_01.webp" alt="AI창업지도사 1급" loading="lazy"></figure><div class="lic-cap"><b>AI창업지도사 1급</b><span>2026.01.29 · 브레인플랫폼(주)</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="1"><img src="assets/licenses/lc_02.webp" alt="창업지도사 1급" loading="lazy"></figure><div class="lic-cap"><b>창업지도사 1급</b><span>2025.05.13 · 한국지식자원개발원</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="2"><img src="assets/licenses/lc_03.webp" alt="축제행사안전관리사 2급" loading="lazy"></figure><div class="lic-cap"><b>축제행사안전관리사 2급</b><span>2025.09.10 · 한국축제콘텐츠협회 · 한국마이스관광연구소</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="3"><img src="assets/licenses/lc_04.webp" alt="컴퓨터활용능력 1급" loading="lazy"></figure><div class="lic-cap"><b>컴퓨터활용능력 1급</b><span>2023.02.17 · 대한상공회의소(국가기술자격)</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="4"><img src="assets/licenses/lc_05.webp" alt="워드프로세서 2급" loading="lazy"></figure><div class="lic-cap"><b>워드프로세서 2급</b><span>2003.03.28 · 대한상공회의소(국가기술자격)</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="5"><img src="assets/licenses/lc_06.webp" alt="3D펜 창의지도사" loading="lazy"></figure><div class="lic-cap"><b>3D펜 창의지도사</b><span>2023.07.10 · 국제희망드림</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="6"><img src="assets/licenses/lc_07.webp" alt="드론코딩지도사" loading="lazy"></figure><div class="lic-cap"><b>드론코딩지도사</b><span>2023.07.10 · 국제희망드림</span></div></div>
+    </div>
+    <div class="c-label">수료증</div>
+    <div class="lic">
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="7"><img src="assets/licenses/lc_08.webp" alt="2025 전북 마이스 아카데미(재직자과정)" loading="lazy"></figure><div class="lic-cap"><b>2025 전북 마이스 아카데미(재직자과정)</b><span>2025.05.31 · (재)전북특별자치도문화관광재단</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="8"><img src="assets/licenses/lc_09.webp" alt="2023 전북 관광 전문인력 양성 아카데미" loading="lazy"></figure><div class="lic-cap"><b>2023 전북 관광 전문인력 양성 아카데미</b><span>컨벤션 기획사 2급 자격증 대비 교육 · 2023.12.10 · (재)전라북도문화관광재단</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="9"><img src="assets/licenses/lc_10.webp" alt="HACCP 팀장과정" loading="lazy"></figure><div class="lic-cap"><b>HACCP 팀장과정</b><span>2023.08.18 · 전북대학교 HACCP 교육원</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="10"><img src="assets/licenses/lc_11.webp" alt="식품 품질관리자 양성과정 2기" loading="lazy"></figure><div class="lic-cap"><b>식품 품질관리자 양성과정 2기</b><span>2023.08.23 · (재)전북바이오융합산업진흥원</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="11"><img src="assets/licenses/lc_12.webp" alt="온라인마케터 양성교육 (140시간)" loading="lazy"></figure><div class="lic-cap"><b>온라인마케터 양성교육 (140시간)</b><span>2023.06.20 · 전북여성새로일하기센터</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="12"><img src="assets/licenses/lc_13.webp" alt="2023 평생학습 강사학교 「슬기로운 강사생활」" loading="lazy"></figure><div class="lic-cap"><b>2023 평생학습 강사학교 「슬기로운 강사생활」</b><span>2023.11.27 · 전주시</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="13"><img src="assets/licenses/lc_14.webp" alt="전북콘텐츠기업지원센터 서포터즈 1기" loading="lazy"></figure><div class="lic-cap"><b>전북콘텐츠기업지원센터 서포터즈 1기</b><span>2023.10.06 · (재)전라북도콘텐츠융합진흥원</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="14"><img src="assets/licenses/lc_15.webp" alt="「Win-Win's」 청년 여행 서포터즈" loading="lazy"></figure><div class="lic-cap"><b>「Win-Win's」 청년 여행 서포터즈</b><span>2023.11.11 · 익산문화관광재단</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="15"><img src="assets/licenses/lc_16.webp" alt="2023 전주여행학교 3기" loading="lazy"></figure><div class="lic-cap"><b>2023 전주여행학교 3기</b><span>2023.11.02 · 전주시</span></div></div>
+        <div class="lic-item"><figure class="item" data-key="lic" data-i="16"><img src="assets/licenses/lc_17.webp" alt="전통문화마을 홍보서포터즈 활동증명서" loading="lazy"></figure><div class="lic-cap"><b>전통문화마을 홍보서포터즈 활동증명서</b><span>2023.12.14 · (사)전통문화마을</span></div></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-video">
+    <div class="p-head">
+      <h3><span class="nm">영상·숏폼</span><em>지역의 매력을 짧고 강하게 전하는 영상</em></h3>
+      <div><div class="role"><span>숏폼</span><span>유튜브</span><span>AI 영상</span></div><p>전북 MICE 서포터즈로 기획·제작한 릴스가 2025 코리아 영마이스 앰배서더 총회 숏폼 부문 대상을 받았습니다. 전북콘텐츠기업지원센터 서포터즈로 전북과 콘텐츠 기업을 알리는 유튜브 영상을 만들었고, 별담 청년제에서는 대학생을 위한 AI 숏폼 2편을 제작해 상영했습니다.</p></div>
+    </div>
+    <div class="reels" id="reels"></div>
+    <div class="sites">
+      <div class="sites-head"><b>YouTube</b><span>2023 전북콘텐츠기업지원센터 서포터즈 1기</span></div>
+      <div class="yt-grid" id="yt"></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-title reveal"><h2 class="h2">About me</h2></div>
+  <div class="about">
+    <div class="card intro-card reveal">
+      <img src="assets/profile.jpg" alt="김수진">
+      <div>
+        <p class="who">김수진 <span>SUJIN KIM · 나들AI관광연구소</span></p>
+        <p>AI로 일하는 로컬관광·MICE 기획자 김수진입니다. 2023년부터 전북 곳곳을 서포터즈와 취재자로 활동하며 관광, 축제, MICE 콘텐츠를 만들었고, 창업지원사업과 축제 서포터즈 운영을 맡으며 현장 운영을 익혔습니다. 지금은 경희대학교 관광대학원에서 컨벤션전시경영을 공부하며, AI디지털배움터와 사회적기업 컨설팅 현장에서 AI 활용을 돕고 있습니다. 이 경험을 모아 나들AI관광연구소를 준비하고 있습니다.</p>
+        <p class="hobby"><img src="assets/board.webp" alt="스노보드">쉬는 날에는 강원도 휘닉스파크를 베이스로 스노보드를 탑니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tl-wrap">
+    <div class="card reveal">
+      <div class="tl"><div class="when">2026.03 — NOW</div><div><h3>경희대학교 관광대학원 컨벤션전시경영학과</h3>
+        <ul><li>재학 중</li></ul></div></div>
+      <div class="tl"><div class="when">2026.05 — NOW</div><div><h3>AI디지털배움터</h3>
+        <ul><li>시니어·장애인·기관 대상 AI 교육 지원</li></ul><a class="go" href="#work" data-go="sns">View work →</a></div></div>
+      <div class="tl"><div class="when">2026.08 — 2026.09</div><div><h3>남원시 사회연대경제기업 AI 홍보·마케팅 컨설팅<small>2개월</small></h3>
+        <ul><li>기업별 AI 마케팅 컨설팅</li></ul><a class="go" href="#work" data-go="sns">View work →</a></div></div>
+      <div class="tl"><div class="when">2025.06 — 2026.02</div><div><h3>㈜커넥트, 그린키킵<small>9개월</small></h3>
+        <ul><li>관광·마케팅 회사 ㈜커넥트 근무</li><li>대리</li><li>콘텐츠 기획·마케팅</li><li>푸드클래스 강의</li></ul></div></div>
+      <div class="tl"><div class="when">2024.04 — 2024.12</div><div><h3>기전대학 산학협력단<small>9개월</small></h3>
+        <ul><li>부안 창업지원사업 담당</li><li>창업교육 운영</li></ul><a class="go" href="#work" data-go="editorial">View work →</a></div></div>
+      <div class="tl"><div class="when">2024.03 — 2026.02</div><div><h3>전주기전대학교 사회적경제인재양성과</h3>
+        <ul><li>졸업</li></ul></div></div>
+      <div class="tl"><div class="when">2015.12 — 2022.05</div><div><h3>영어강사<small>5년 10개월</small></h3>
+        <ul><li>영어강의 전담</li><li>초중등 영어강의</li><li>영어학습 지도</li></ul></div></div>
+      <div class="tl"><div class="when">2010.03 — 2016.02</div><div><h3>전북대학교 작물생명과학과</h3>
+        <ul><li>졸업</li></ul></div></div>
+    </div>
+    <div class="lists">
+      <div class="card reveal"><div class="mini-h">Skills</div><div><div class="tags"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>NotebookLM</span><span>Photoshop</span><span>Premiere Pro</span><span>After Effects</span><span>Google Flow</span></div></div></div>
+      <div class="card reveal"><div class="mini-h">License</div>
+        <div>
+          <div class="row"><span>AI창업지도사 1급</span><span>2026</span></div>
+          <div class="row"><span>사회복지사 2급</span><span>2026</span></div>
+          <div class="row"><span>축제행사안전관리자 2급</span><span>2025</span></div>
+          <div class="row"><span>창업지도사 1급</span><span>2025</span></div>
+          <div class="row"><span>컴퓨터활용능력 1급</span><span>2023</span></div>
+          <div class="row"><span>한국사능력검정 1급</span><span>2022</span></div>
+          <div class="row"><span>GTQ(포토샵)</span><span>2017</span></div>
+        </div></div>
+      <div class="card reveal"><div class="mini-h">Training</div>
+        <div>
+          <div class="row"><span>로컬비즈니스모델스쿨 in 순창</span><span>2026</span></div>
+          <div class="row"><span>식품외식 푸드테크 기술사업화 교육</span><span>2025</span></div>
+          <div class="row"><span>식품품질관리자 양성과정 · HACCP 팀장과정</span><span>2023</span></div>
+          <div class="row"><span>온라인마케터 양성교육</span><span>2023</span></div>
+          <div class="row"><span>청년허브센터 청년글로벌체험(베트남 비즈니스 현장 방문)</span><span>2023</span></div>
+        </div></div>
+      <div class="card reveal"><div class="mini-h">Awards</div>
+        <div>
+          <div class="row"><span>전북특별자치도의회 의장 표창(전북 별담 청년제, 청년정책 활성화 기여)</span><span>2026</span></div>
+          <div class="row"><span>G타운 청년 거버넌스 우수활동가상(농생명 ICT 분과)</span><span>2026</span></div>
+          <div class="row"><span>aT ‘식품외식․푸드테크 기술사업화 교육 성과공유대회’ 대상 (농림축산식품부장관상)</span><span>2025</span></div>
+          <div class="row"><span>푸드테크 파이터 2 모의투자대회 우수상</span><span>2025</span></div>
+          <div class="row"><span>푸드테크 파이터 1 아이디어 경진대회 우수상</span><span>2025</span></div>
+          <div class="row"><span>2025 전북권 대학 연합 창업아이디어 경진대회 최우수상(팀)</span><span>2025</span></div>
+          <div class="row"><span>코리아 영마이스 앰배서더 총회 숏폼 대상</span><span>2025</span></div>
+          <div class="row"><span>전북 청년 MICE 서포터즈 성과우수상</span><span>2025</span></div>
+          <div class="row"><span>전북특별자치도 청년축제 서포터즈 도지사상</span><span>2024</span></div>
+          <div class="row"><span>전북문화관광재단 생생리뷰단 열정빵빵상</span><span>2024</span></div>
+          <div class="row"><span>여행학교 3기 우수콘텐츠상</span><span>2023</span></div>
+          <div class="row"><span>익산 다다영등 e로우미 최우수 서포터즈</span><span>2023</span></div>
+          <div class="row"><span>익산 다e로움 상권르네상스 펀펀한 영상공모전 아차상</span><span>2023</span></div>
+          <div class="row"><span>우수독서동아리상</span><span>2023</span></div>
+          <div class="row"><span>전북콘텐츠기업지원센터 서포터즈 1기 우수 서포터즈상</span><span>2023</span></div>
+        </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact">
+    <div class="reveal">
+      <h2 class="h2">Contact</h2>
+      <p class="contact-lead">로컬관광·MICE 기획부터 AI 교육·마케팅까지, 나들AI관광연구소가 함께 만들겠습니다.<br>포트폴리오를 끝까지 봐주셔서 감사합니다.</p>
+    </div>
+    <div class="c-card card reveal">
+      <div class="row"><span>Name</span><b>김수진</b></div>
+      <div class="row"><span>Company</span><b>나들AI관광연구소</b></div>
+      <div class="row"><span>Email</span><b>kim9553678@gmail.com</b></div>
+      <div class="row"><span>Phone</span><b>010-6439-9553</b></div>
+      <div class="row"><span>Blog</span><b><a href="https://blog.naver.com/boardtrip" target="_blank" rel="noopener">Boardtrip</a></b></div>
+      <div class="row"><span>Instagram</span><b><a href="https://instagram.com/sujinkim0708" target="_blank" rel="noopener">@sujinkim0708</a></b></div>
+      <button class="copy" id="copy" type="button"><em>Copy email</em></button>
+    </div>
+  </div>
+  <div class="foot"><span>© 2026 나들AI관광연구소 · SUJIN KIM</span><a href="#top">Back to top ↑</a></div>
+</section>
+
+<div class="viewer" id="viewer"><div class="vw-bar"><b></b><span></span><button class="vw-x" aria-label="닫기">✕</button></div><div class="vw-grid"></div></div>
+<div class="lb" id="lb"><button class="x" aria-label="닫기">✕</button><button class="pv" aria-label="이전">←</button><button class="nx" aria-label="다음">→</button><span class="count"></span></div>
+<script>
+/* ===== 여기만 고치면 돼요 =====
+   사진은 assets 폴더 안에 아래 이름 그대로 넣으면 자동으로 바뀌어요.
+   파일이 없으면 회색 "IMAGE" 칸이 대신 보여요. */
+const EMAIL = 'kim9553678@gmail.com';
+const A = 'assets/';
+const TABS = {
+  interior:  '로컬관광·MICE',
+  editorial: '기획·운영',
+  web:       '콘텐츠·취재',
+  character: '대표 수상',
+  sns:       'AI 교육·컨설팅',
+  video:     '영상·숏폼',
+};
+const HIDE = [];
+
+Object.entries(TABS).forEach(([k, name]) => document.querySelectorAll(`.tab[data-tab="${k}"] .nm, #desk .fold[data-tab="${k}"] span, #p-${k} h3 .nm`).forEach(e => e.textContent = name));
+HIDE.forEach(k => document.querySelectorAll(`.tab[data-tab="${k}"], #desk .fold[data-tab="${k}"], #p-${k}`).forEach(e => e.remove()));
+if (!document.querySelector('.tab.on')) { const f = document.querySelector('.tab'); if (f) { f.classList.add('on'); document.getElementById('p-' + f.dataset.tab).classList.add('on'); } }
+document.querySelectorAll('[data-go]').forEach(a => { if (!document.getElementById('p-' + a.dataset.go)) a.dataset.go = document.querySelector('.tab').dataset.tab; });
+
+const pad = n => String(n).padStart(2, '0');
+const seq = (pre, n, ext = 'jpg') => Array.from({length: n}, (_, i) => `${pre}${pad(i + 1)}.${ext}`);
+
+const g = (dir, list, cls) => list.map(([t, s, pos], i) => ({src: `assets/${dir}/${pad(i + 1)}.webp`, t, s, cls, pos}));
+const G = {
+  g1: g('g1', [
+    ['2025 전북 청년 MICE 서포터즈', '활동 사례 발표', '50% 60%'],
+    ['2025 코리아 영마이스 앰배서더 총회', '숏폼 챌린지 대상', '50% 48%'],
+    ['2025 코리아 영마이스 앰배서더 총회', '전북 마이스 서포터즈 마이스어스 대상', '50% 50%'],
+    ['2023 전북콘텐츠기업지원센터 청년 콘텐츠 서포터즈 1기', '수료식', '50% 35%'],
+    ['2026 로컬비즈니스모델스쿨 in 순창', '지역문제 해결 창업 해커톤 발표', '50% 50%'],
+    ['2026 전북 별담 청년제', '전북특별자치도의회 의장 표창', '50% 65%'],
+  ], 'ratio-a4l'),
+  g2: g('g2', [
+    ['2024 근대역사문화축제', '서포터즈 운영 담당', '50% 12%'],
+    ['2024 전북특별자치도 청년축제', '전북청년허브센터 부스 운영 · 도지사상', '50% 5%'],
+    ['2025 완주청년맥주축제', '완주청년정책이장단 부스 운영', '50% 33%'],
+    ['해봄교육공동체 MZ 푸드교실', '경로당·노인복지회관 세대공감 교육', '50% 42%'],
+    ['2026 전북청년정책참여단', '참여단 활동', '50% 40%'],
+    ['2026 전북청년정책참여단', '분과 워크숍', '50% 40%'],
+    ['2025 aT ‘식품외식․푸드테크 기술사업화 교육 성과공유대회’', '대상 · 농림축산식품부장관상', '50% 45%'],
+    ['2023 모두다', '', '50% 10%'],
+  ], 'ratio-wk'),
+  c1: g('c1', [
+    ['남원 사회적기업 AI 마케팅 컨설팅', '남원아동발달센터'],
+    ['남원 사회적기업 AI 마케팅 컨설팅', '남원아동발달센터'],
+    ['남원 사회적기업 AI 마케팅 컨설팅', '서남환경'],
+    ['남원 사회적기업 AI 마케팅 컨설팅', '숲길'],
+    ['남원 사회적기업 AI 마케팅 컨설팅', '숲길'],
+    ['남원 사회적기업 AI 마케팅 컨설팅', '지리산 펜션'],
+  ]),
+};
+
+/* 릴스: [파일 이름, 조회수, 제목, 저장, 공유, 댓글, 링크] */
+const REELS = [
+  ['reel1', '', '마이스어스 · 2025 코리아 영마이스 앰배서더 총회 숏폼 대상작', '', '', '', 'https://www.instagram.com/reel/DNDGINaps1h/'],
+  ['reel2', '', '대학생 AI 꿀팁 5 · 2026 전북 별담 청년제', '', '', ''],
+  ['reel3', '', 'AI 4총사의 대학생활 · 2026 전북 별담 청년제', '', '', ''],
+];
+
+/* 유튜브: [영상 ID, 제목] */
+const YT = [
+  ['Vvq0bdv32vM', '익산에서 여름휴가 - 호러 홀로그램 페스티벌'],
+  ['wfpI_rrvKRU', '아이유를 맞춰라! 딥보이스 VS 실제 가수 구분 가능?'],
+  ['XKcI9Drbr70', '전북콘텐츠기업지원센터 탐방기 by 수진'],
+  ['mVrc83U9Nso', '막걸리 한 사발? 전주 신중앙시장으로!'],
+];
+(document.getElementById('yt') || {}).innerHTML = YT.map(([id, t]) => `<a class="yt" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><span class="yt-img"><img src="assets/yt/${id}.webp" alt="" loading="lazy"><i>▶</i></span><b>${t}</b></a>`).join('');
+
+/* 블로그·기사: [연도, 분류, [[제목, 링크], ...]] */
+const B = 'https://blog.naver.com/boardtrip/';
+const LINKS = [
+  ['2025', 'MICE·로컬', [['전북 MICE 서포터즈 · 숏폼 대상', B + '224162158462'], ['전북 MICE 서포터즈 활동기', B + '223997157442'], ['영마이스 앰배서더 숏폼 대상 기사', 'https://www.dailysportshankook.co.kr/news/articleView.html?idxno=412692'], ['W:PLAN 여성청년MICE동아리', B + '224071175491'], ['완주 문화선도산단 에디터', B + '224009353514'], ['푸드테크 성과공유대회 대상 기사', 'https://www.ccnnews.co.kr/news/articleView.html?idxno=390248']]],
+  ['2024', '취재·리뷰', [['부안 청년사업가 인터뷰', B + '223665069621'], ['생생리뷰단 · 열정빵빵상', B + '223706371569'], ['덕진공원 서포터즈', B + '223536291534'], ['전북청년축제 서포터즈 · 도지사상', B + '223591092443']]],
+  ['2023', '로컬관광 콘텐츠', [['완주 관광 콘텐츠 · 「여행으로 재생」', B + '223265463394'], ['완주 관광 콘텐츠 · 「여행을 완주하다」', B + '223279577324'], ['전주여행학교 3기 · 우수콘텐츠상', B + '223374324151'], ['윈윈즈 · 익산 관광 콘텐츠', B + '223377505107'], ['익산 다다영등 e로우미 서포터즈 · 최우수 서포터즈', B + '223377246638']]],
+  ['2023', '사회적경제·기타', [['사회적기업 서포터즈', B + '223245703129'], ['나을협동조합 인터뷰', B + '223274079472'], ['덕진공원 사회적기업 청년장터', B + '223245770057'], ['전주시 사회적경제박람회', B + '223253694173'], ['전북콘텐츠기업지원센터 서포터즈 1기', B + '223232271964'], ['우수독서동아리 활동 발표', B + '223236868187'], ['식품품질관리자 · HACCP 팀장과정', B + '223222374535']]],
+];
+(document.getElementById('links') || {}).innerHTML = LINKS.map(([y, k, list]) => `<div class="site-col">
+  <div class="site-y"><b>${y}</b><span>${k}</span></div>
+  <ul>${list.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener"><b>${t}</b><span>↗</span></a></li>`).join('')}</ul></div>`).join('');
+
+/* 타임라인: [연도, 분류, ['활동 · 내용', ...]] */
+const SITES = [
+  ['2026', '학업·교육', ['경희대 관광대학원 · 컨벤션전시경영학과 입학', 'AI디지털배움터 · 시니어·장애인·기관 AI 교육']],
+  ['2026', '컨설팅·로컬', ['남원 사회적기업 · AI 마케팅 컨설팅', '완주 로컬브랜딩 · 주민 이야기로 굿즈 아이디어화', '해봄교육공동체 · MZ 푸드교실 운영']],
+  ['2026', '청년정책', ['전북청년정책참여단 · 금융·복지·문화 분과장, 의장상', '완주청년정책이장단 · 홍보분과장', 'G타운 청년 거버넌스 · 농생명 ICT 분과, 우수활동가상', '별담 청년제 · AI 라운지 기획·부스 운영']],
+  ['2026', '창업', ['로컬비즈니스모델스쿨 in 순창 · 창업 해커톤 발표', '모두의창업 2차 · 1라운드 통과']],
+  ['2025', '경력', ['㈜커넥트 · 관광·마케팅 회사 근무 (대리)']],
+  ['2025', 'MICE', ['전북 MICE 서포터즈 · 숏폼 대상, 성과우수상', 'W:PLAN 여성청년MICE동아리 · 동아리장']],
+  ['2025', '로컬·정책', ['완주컬처링 · 문화선도산단 에디터', '완주청년정책이장단 · 서기, 맥주축제 부스 운영']],
+  ['2025', '푸드테크', ['aT ‘식품외식․푸드테크 기술사업화 교육 성과공유대회’ · 대상(농림축산식품부장관상)']],
+  ['2024', '창업지원', ['부안 창업지원사업 · 담당자(4~12월)', '부안청년활동가 홍보 서포터즈 · 청년사업가 인터뷰']],
+  ['2024', '축제', ['근대역사문화축제 · 서포터즈 운영 담당', '전북청년축제 서포터즈 · 기획, 부스 운영, 도지사상', '완주청년맥주축제 · 치맥하삼례 홍보·먹거리 부스']],
+  ['2024', '리뷰·모니터링', ['생생리뷰단 · 공연·전시 모니터링, 열정빵빵상', '덕진공원 서포터즈 · 콘텐츠 6건', '군산 술익는 마을 · 1박2일 프로그램 참여']],
+  ['2023', '로컬관광', ['완주 여행 콘텐츠 제작 참여 · 「여행으로 재생」, 「여행을 완주하다」', '전주여행학교 3기 · 전주 관광 콘텐츠 기획·발표, 우수콘텐츠상', '윈윈즈 · 익산 관광 콘텐츠 제작']],
+  ['2023', '서포터즈', ['전북콘텐츠기업지원센터 1기 · 우수 서포터즈상', '익산 다다영등 e로우미 서포터즈 · 최우수 서포터즈', '사회적기업 서포터즈 · 취재·인터뷰']],
+  ['2023', '교육·기타', ['온라인마케터 양성교육 · 수료', '식품품질관리자 양성과정 · HACCP 팀장과정 수료', '청년글로벌체험 · 베트남 비즈니스 현장 방문', '우수독서동아리 · 우수독서동아리상']],
+];
+(document.getElementById('sites') || {}).innerHTML = SITES.map(([y, k, list]) => `<div class="site-col">
+  <div class="site-y"><b>${y}</b><span>${k}</span></div>
+  <ul>${list.map(t => { const [brand, place] = t.split(' · '); return `<li><b>${brand}</b><span>${place || ''}</span></li>`; }).join('')}</ul></div>`).join('');
+
+/* 문서: [폴더 이름, 쪽수, 영문 제목, 한글 설명] → assets/docs/doc1/01.jpg ... */
+const DOCS = [];
+const lists = {chars: [7, 1, 2, 3, 4, 5, 6, 8].map(n => `${A}awards/aw_0${n}.webp`)};
+lists.lic = Array.from({length: 17}, (_, i) => `${A}licenses/lc_${pad(i + 1)}.webp`);
+/* galleries */
+document.querySelectorAll('[data-gallery]').forEach(box => {
+  const key = box.dataset.gallery, items = G[key] || [];
+  lists[key] = items.map(x => x.src);
+  box.innerHTML = items.map((x, i) => `<figure class="item ${x.cls ?? 'ratio-45'}" data-key="${key}" data-i="${i}" data-cur="View">
+    <img src="${x.src}" alt="${x.t || ''}" loading="lazy"${x.pos ? ` style="object-position:${x.pos}"` : ''}>${x.t ? `<figcaption class="cap">${x.t}<small>${x.s || ''}</small></figcaption>` : ''}</figure>`).join('');
+});
+
+
+/* document shelf: cover card opens the full set */
+(document.getElementById('docs') || {}).innerHTML = DOCS.map(([dir, n, t, d]) => {
+  const key = 'doc_' + dir;
+  lists[key] = seq(`${A}docs/${dir}/`, n);
+  return `<figure class="doc" data-doc="${key}" data-t="${t}" data-d="${d}"><img src="${lists[key][0]}" alt="${d}" loading="lazy">
+    <figcaption><b>${t}</b><span>${d}</span><em>${n}p</em></figcaption></figure>`;
+}).join('');
+
+/* reels: hover plays muted, click toggles sound */
+(document.getElementById('reels') || {}).innerHTML = REELS.map(([k, v, title, save, share, cmt, url], i) => `<${url ? `a href="${url}" target="_blank" rel="noopener"` : 'div'} class="reel" data-cur="Play">
+  <img src="${A}video/${k}.jpg?v=2" alt="" loading="lazy">${url ? '' : `<video src="${A}video/${k}.mp4" muted loop playsinline preload="none"></video>`}
+  <span class="rk">TOP ${i + 1}</span><span class="pl">${url ? '▶ INSTAGRAM' : '▶ PLAY'}</span>
+  <div class="info">${v ? `<b>${v}<small>뷰</small></b>` : ''}<span>${title}</span>${save || share || cmt ? `<em><span>저장 ${save}</span><span>공유 ${share}</span><span>댓글 ${cmt}</span></em>` : ''}</div></${url ? 'a' : 'div'}>`).join('');
+document.querySelectorAll('.reel').forEach(r => {
+  const v = r.querySelector('video');
+  if (!v) return;
+  const play = () => { v.play().catch(() => {}); r.classList.add('playing'); };
+  r.addEventListener('mouseenter', play);
+  r.addEventListener('mouseleave', () => { if (v.muted) { v.pause(); r.classList.remove('playing'); } });
+  r.addEventListener('click', () => {
+    document.querySelectorAll('.reel video').forEach(o => { if (o !== v) { o.muted = true; o.pause(); o.closest('.reel').classList.remove('playing'); } });
+    v.muted = !v.muted; play();
+  });
+});
+
+/* stop reels when leaving: tab switch, scrolled out, page hidden */
+function stopReel(v) { if (!v) return; v.pause(); v.muted = true; v.closest('.reel').classList.remove('playing'); }
+const stopAllReels = () => document.querySelectorAll('.reel video').forEach(stopReel);
+const reelIo = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) stopReel(e.target.querySelector('video')); }), {threshold: .25});
+document.querySelectorAll('.reel').forEach(r => reelIo.observe(r));
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopAllReels(); });
+
+/* mobile menu */
+const topBar = document.querySelector('.top'), burger = document.querySelector('.burger');
+burger.addEventListener('click', () => { const o = topBar.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => { topBar.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+/* tabs */
+const tabs = document.querySelectorAll('.tab');
+function openTab(name, jump) {
+  stopAllReels();
+  tabs.forEach(t => t.classList.toggle('on', t.dataset.tab === name));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + name));
+  document.querySelector(`.tab[data-tab="${name}"]`).scrollIntoView({inline: 'center', block: 'nearest'});
+  if (jump || document.querySelector('.tabs-wrap').getBoundingClientRect().top < 70)
+    window.scrollTo({top: document.querySelector('.panels').getBoundingClientRect().top + scrollY - 140, behavior: jump ? 'smooth' : 'auto'});
+}
+tabs.forEach(t => t.addEventListener('click', () => openTab(t.dataset.tab)));
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); openTab(a.dataset.go, true); }));
+
+/* desk folders open their tab */
+document.querySelectorAll('#desk .fold').forEach(f => f.addEventListener('click', () => openTab(f.dataset.tab, true)));
+document.querySelectorAll('.p-head p').forEach(p => { p.innerHTML = p.innerHTML.replace(/<br>/g, ' <br>').replace(/다\.\s+(?=\S)/g, '다. <span class="pbr"></span>'); });
+
+/* lightbox */
+const lb = document.getElementById('lb'), lbImg = new Image(), lbCount = lb.querySelector('.count');
+lb.prepend(lbImg);
+let cur = {key: null, i: 0}, dragged = false;
+const show = () => { const l = lists[cur.key]; lbImg.src = l[cur.i]; lbCount.textContent = `${cur.i + 1} / ${l.length}`; };
+const step = d => { const n = lists[cur.key].length; cur.i = (cur.i + d + n) % n; show(); };
+const close = () => { lb.classList.remove('on'); if (!document.getElementById('viewer').classList.contains('on')) document.body.style.overflow = ''; };
+document.addEventListener('click', e => {
+  const f = e.target.closest('figure.item');
+  if (!f || dragged) return;
+  cur = {key: f.dataset.key, i: +f.dataset.i}; show(); lb.classList.add('on'); document.body.style.overflow = 'hidden';
+});
+lb.querySelector('.x').onclick = close;
+lb.querySelector('.pv').onclick = () => step(-1);
+lb.querySelector('.nx').onclick = () => step(1);
+lb.addEventListener('click', e => { if (e.target === lb) close(); });
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('on')) return;
+  if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1);
+});
+
+
+/* document viewer: all pages at once, click a page to enlarge */
+const vw = document.getElementById('viewer'), vwGrid = vw.querySelector('.vw-grid');
+document.getElementById('docs')?.addEventListener('click', e => {
+  const f = e.target.closest('.doc'); if (!f) return;
+  const key = f.dataset.doc;
+  vw.querySelector('.vw-bar b').textContent = f.dataset.t;
+  vw.querySelector('.vw-bar span').textContent = f.dataset.d + ' · ' + lists[key].length + 'p';
+  vwGrid.innerHTML = lists[key].map((src, i) => `<figure class="item" data-key="${key}" data-i="${i}"><img src="${src}" alt="" loading="lazy"><em>${i + 1}</em></figure>`).join('');
+  vw.classList.add('on'); vw.scrollTop = 0; document.body.style.overflow = 'hidden';
+});
+const closeVw = () => { vw.classList.remove('on'); document.body.style.overflow = ''; };
+vw.querySelector('.vw-x').onclick = closeVw;
+vw.addEventListener('click', e => { if (e.target === vw) closeVw(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && vw.classList.contains('on') && !lb.classList.contains('on')) closeVw(); });
+
+/* carousels: buttons + mouse drag */
+document.querySelectorAll('.carousel').forEach(c => {
+  const tr = c.querySelector('.track');
+  c.querySelectorAll('.c-btns button').forEach(b => b.onclick = () => tr.scrollBy({left: b.dataset.dir * tr.clientWidth * .8, behavior: 'smooth'}));
+  let x0, s0, down = false;
+  tr.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; dragged = false; x0 = e.clientX; s0 = tr.scrollLeft; });
+  window.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - x0; if (Math.abs(dx) > 5) { dragged = true; tr.classList.add('drag'); } tr.scrollLeft = s0 - dx; });
+  window.addEventListener('pointerup', () => { if (!down) return; down = false; tr.classList.remove('drag'); setTimeout(() => dragged = false, 0); });
+});
+
+/* reveal + count up */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in'); io.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(n => {
+    const end = +n.dataset.count, t0 = performance.now();
+    const tick = t => { const p = Math.min(1, (t - t0) / 1300); n.textContent = Math.round(end * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+}), {threshold: .15});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const navIo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), {rootMargin: '-45% 0px -50%'});
+['top', 'work', 'about', 'contact'].forEach(id => navIo.observe(document.getElementById(id)));
+
+document.getElementById('copy').onclick = async e => {
+  const label = e.currentTarget.querySelector('em');
+  try { await navigator.clipboard.writeText(EMAIL); label.textContent = 'Copied ✓'; }
+  catch { label.textContent = 'Select'; }
+  setTimeout(() => label.textContent = 'Copy email', 1800);
+};
+
+</script>
+</body>
+</html>
